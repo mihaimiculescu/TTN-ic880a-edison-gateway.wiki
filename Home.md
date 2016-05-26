@@ -16,5 +16,5 @@ The mounted gateway will be a perfect fit inside!
 |------------------------------|-----------------------|--------------------|
 |iC880A-SPI – LoRaWAN Concentrator 868MHz      | EUR 189.- (excl. tax) | [IMST Webshop](http://webshop.imst.de/ic880a-spi-lorawan-concentrator-868mhz.html) |
 |Intel Edison Kit For Arduino| EUR 93.28 (excl. VAT) | [Farnell](http://uk.farnell.com/intel/edi2arduin-al-k/intel-edison-kit-for-arduino/dp/2499335)|  
-|(you can order the Arduino wherever you find it)| EUR 81.27 (excl. VAT) | [BWCL](http://www.bwcl.co.uk/edison-kit-for-arduino-edi2arduinalk-p-166247.html)
+|(you can order the kit wherever you find it)| EUR 81.27 (excl. VAT) | [BWCL](http://www.bwcl.co.uk/edison-kit-for-arduino-edi2arduinalk-p-166247.html)
 ####- to be continued -
