@@ -10,7 +10,7 @@ Our gateway will be based on the [IMST iC880a SPI board](http://www.wireless-sol
 **Step 1 (optional):** Before anything, get a box of chocolates. It doesn't matter what brand it is, as long as the box is **metallic** AND as long as you like the chocolates. It needs to have the right size: Mine is about 22x16x6 cm. ![](https://github.com/mihaimiculescu/TTN-ic880a-edison-gateway/blob/spi/images/Chocolates.jpg)
 The mounted gateway will be a perfect fit inside!   
 **Step 2:** Order the items on the shopping list    
-**Part                                        | Price                 | Order/link**    
+**Part````````````````````````````````````````| Price                 | Order/link**    
 ----------------------------------------------|-----------------------|--------------------     
 iC880A-SPI – LoRaWAN Concentrator 868MHz      | EUR 189.- (excl. tax) | [IMST Webshop](http://webshop.imst.de/ic880a-spi-lorawan-concentrator-868mhz.html)
 
