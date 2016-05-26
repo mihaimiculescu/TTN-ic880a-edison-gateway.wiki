@@ -1,14 +1,15 @@
 # From zero to LoRaWAN in a weekend
 
-So you want to extend the coverage of [The Things Network](http://thethingsnetwork.org) in your neighborhood but missed the kickstarter to buy a gateway?
+Extend the coverage of [The Things Network](http://thethingsnetwork.org) in your neighborhood with a DIY gateway!
 
-*Worry not!* It's really easy to build one yourself that is on par with most other gateways when it comes to specs, but is significantly cheaper.
+It's really easy to build one yourself and you will be up and running in (almost) no time. Just read this on.
 
 ## Ordering the parts
 
-Our gateway will be based on the [IMST iC880a board](http://www.wireless-solutions.de/products/radiomodules/ic880a). This is the most important piece, the rest are components you might even have already lying around.
-
-Here's our shopping list:
+Our gateway will be based on the [IMST iC880a SPI board](http://www.wireless-solutions.de/products/radiomodules/ic880a). This is the muscle of the gateway. The brain(s) is the Edison, that you might even have already lying around, as I have.
+First (optional) step: Before anything, get a box of chocolates. It doesn't matter what brand it is, as long as the box is made of tin AND as long as you like the chocolates. It needs to have the right size: [Mine is about 22x16x6 cm](https://github.com/mihaimiculescu/TTN-ic880a-edison-gateway/blob/spi/images/Chocolates.jpg).
+The mounted gateway is a perfect fit inside!
+Here's our shopping list (largely courtesy of the TTN Zürich community):
 
 Part                           | Price                 | Order/link
 -------------------------------|-----------------------|--------------------
