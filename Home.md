@@ -1,6 +1,6 @@
 ## From no WAN LoRaWAN in no time
 ### - under construction -    
-####Extend the coverage of [The Things Network](http://thethingsnetwork.org) in your neighborhood with a DIY gateway!   
+####Extend the coverage of [The Things Network](http://thethingsnetwork.org) in your neighborhood with a high-end DIY gateway!   
 It's really easy to build one yourself and you will be up and running in (almost) no time. Just read this on.
 
 ## Ordering the parts
