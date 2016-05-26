@@ -142,8 +142,6 @@ And add the following block at the end of the file, replacing SSID and password 
 - Unplug the Ethernet cable and close the enclosure
 - **Big Success!** You should now have a running gateway in front of you!
 
-[[https://github.com/ttn-zh/ic880a-gateway/blob/spi/images/gateway.jpg|alt=Gateway ready]]
-
 ## Wrapping up
 
 Depending on the kind of enclosure you selected, you might still need to do one more thing: put the power cable through the weather-proof cable holes.
@@ -156,8 +154,6 @@ Supply 5V  | 4
 GND        | 9
 
 In the following image, I used a tiny, generic breakout board with pin header to connect the wires. That is not really required, it's only to keep the cabling neatly arranged inside the box.
-
-[[https://github.com/ttn-zh/ic880a-gateway/blob/spi/images/power-via-gpio.jpg|alt=Gateway powered via RPi GPIOs]]
 
 And now we're really done!
 
