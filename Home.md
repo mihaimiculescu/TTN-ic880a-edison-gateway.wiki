@@ -11,7 +11,7 @@ Our gateway will be based on the [IMST iC880a SPI board](http://www.wireless-sol
 The mounted gateway will be a perfect fit inside!   
 **Step 2:** Order the items on the shopping list    
 **Part                                        | Price                 | Order/link**    
-----------------------------------------------|-----------------------|--------------------   
+----------------------------------------------|-----------------------|--------------------     
 iC880A-SPI – LoRaWAN Concentrator 868MHz      | EUR 189.- (excl. tax) | [IMST Webshop](http://webshop.imst.de/ic880a-spi-lorawan-concentrator-868mhz.html)
 
 ####- to be continued -
