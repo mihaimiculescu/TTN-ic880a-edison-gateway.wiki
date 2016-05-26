@@ -74,9 +74,6 @@ iC880a pin      | Description   | RPi physical pin
 16              | MOSI          | 19
 17              | NSS           | 24
 
-[[https://github.com/ttn-zh/ic880a-gateway/blob/spi/images/pinout.jpg|alt=Pinout]]
-[[https://github.com/ttn-zh/ic880a-gateway/blob/spi/images/mounted-boards.jpg|alt=Mounted boards]]
-
 We're now ready to power up and start configuring our gateway!
 
 ## Setting up the software
